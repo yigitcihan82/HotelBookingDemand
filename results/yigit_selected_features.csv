@@ -1,0 +1,11 @@
+feature,score,folds
+deposit_type_Non_Refund,0.3150586512191445,5
+market_segment_Online_TA,0.09865792052211982,5
+country_PRT,0.09232235826903183,5
+lead_time,0.0891338347038308,5
+total_of_special_requests,0.06564675940667074,5
+required_car_parking_spaces,0.06160448949155319,5
+prev_cancel_share,0.03723872561415777,5
+agent_infrequent_sklearn,0.022845773083537232,5
+customer_type_Transient,0.019861249847543578,5
+adr,0.01674284691385119,5

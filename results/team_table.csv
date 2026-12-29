@@ -1,0 +1,21 @@
+member,selection path,model,feature set,n_features,PR-AUC CV,PR-AUC test,F1 CV,F1 test,Recall CV,Recall test,ROC-AUC CV,ROC-AUC test
+Batıkan Avşar,filter: mutual information,Dummy,full,81,0.370 ± 0.000,0.37,0.000 ± 0.000,0.0,0.000 ± 0.000,0.0,0.500 ± 0.000,0.5
+Batıkan Avşar,filter: mutual information,Dummy,selected,60,0.370 ± 0.000,0.37,0.000 ± 0.000,0.0,0.000 ± 0.000,0.0,0.500 ± 0.000,0.5
+Batıkan Avşar,filter: mutual information,Logistic regression,full,81,0.872 ± 0.002,0.869,0.774 ± 0.002,0.774,0.823 ± 0.003,0.82,0.908 ± 0.002,0.907
+Batıkan Avşar,filter: mutual information,Logistic regression,selected,60,0.867 ± 0.001,0.862,0.768 ± 0.003,0.765,0.818 ± 0.006,0.818,0.904 ± 0.002,0.899
+Batıkan Avşar,filter: mutual information,k-NN,full,81,0.914 ± 0.002,0.915,0.811 ± 0.002,0.816,0.803 ± 0.015,0.818,0.936 ± 0.002,0.939
+Batıkan Avşar,filter: mutual information,k-NN,selected,60,0.913 ± 0.001,0.913,0.816 ± 0.003,0.816,0.823 ± 0.010,0.821,0.938 ± 0.002,0.936
+Batıkan Avşar,filter: mutual information,Random forest,full,81,0.938 ± 0.001,0.94,0.847 ± 0.003,0.852,0.861 ± 0.003,0.87,0.957 ± 0.001,0.959
+Batıkan Avşar,filter: mutual information,Random forest,selected,60,0.933 ± 0.002,0.937,0.839 ± 0.003,0.848,0.847 ± 0.004,0.855,0.953 ± 0.001,0.956
+Batıkan Avşar,filter: mutual information,HistGradientBoosting,full,81,0.933 ± 0.001,0.934,0.842 ± 0.001,0.845,0.859 ± 0.001,0.864,0.954 ± 0.001,0.955
+Batıkan Avşar,filter: mutual information,HistGradientBoosting,selected,60,0.928 ± 0.003,0.931,0.834 ± 0.005,0.842,0.857 ± 0.008,0.87,0.951 ± 0.002,0.953
+Yiğit Cihan,embedded: LightGBM gain,Dummy,full,81,0.370 ± 0.000,0.37,0.000 ± 0.000,0.0,0.000 ± 0.000,0.0,0.500 ± 0.000,0.5
+Yiğit Cihan,embedded: LightGBM gain,Dummy,selected,10,0.370 ± 0.000,0.37,0.000 ± 0.000,0.0,0.000 ± 0.000,0.0,0.500 ± 0.000,0.5
+Yiğit Cihan,embedded: LightGBM gain,Decision tree,full,81,0.899 ± 0.001,0.903,0.797 ± 0.001,0.806,0.815 ± 0.014,0.821,0.930 ± 0.000,0.933
+Yiğit Cihan,embedded: LightGBM gain,Decision tree,selected,10,0.885 ± 0.003,0.885,0.783 ± 0.004,0.785,0.800 ± 0.012,0.797,0.918 ± 0.002,0.918
+Yiğit Cihan,embedded: LightGBM gain,Naive Bayes,full,81,0.792 ± 0.006,0.793,0.698 ± 0.004,0.703,0.763 ± 0.007,0.756,0.838 ± 0.004,0.839
+Yiğit Cihan,embedded: LightGBM gain,Naive Bayes,selected,10,0.810 ± 0.003,0.806,0.703 ± 0.004,0.701,0.740 ± 0.013,0.738,0.842 ± 0.003,0.839
+Yiğit Cihan,embedded: LightGBM gain,Extra trees,full,81,0.932 ± 0.001,0.932,0.840 ± 0.003,0.844,0.850 ± 0.004,0.856,0.954 ± 0.001,0.954
+Yiğit Cihan,embedded: LightGBM gain,Extra trees,selected,10,0.891 ± 0.002,0.891,0.790 ± 0.003,0.789,0.783 ± 0.009,0.77,0.922 ± 0.002,0.922
+Yiğit Cihan,embedded: LightGBM gain,LightGBM,full,81,0.933 ± 0.001,0.934,0.843 ± 0.001,0.844,0.853 ± 0.005,0.85,0.954 ± 0.001,0.955
+Yiğit Cihan,embedded: LightGBM gain,LightGBM,selected,10,0.905 ± 0.002,0.906,0.806 ± 0.003,0.808,0.806 ± 0.009,0.803,0.932 ± 0.002,0.934

@@ -1,0 +1,33 @@
+name,description,type,unit / categories,% missing,role
+hotel,Hotel of the booking,categorical (binary),City / Resort,0.0,feature
+is_canceled,Booking was cancelled,categorical (binary),0 / 1,0.0,target
+lead_time,Days between booking and arrival,numeric,days,0.0,feature
+arrival_date_year,Year of arrival,date,2015-2017,0.0,excluded: only three years; does not generalise
+arrival_date_month,Month of arrival,date,January-December,0.0,feature
+arrival_date_week_number,Week of arrival,date,1-53,0.0,excluded: redundant with arrival month
+arrival_date_day_of_month,Day of arrival,date,1-31,0.0,feature
+stays_in_weekend_nights,Weekend nights booked,numeric,nights,0.0,feature
+stays_in_week_nights,Week nights booked,numeric,nights,0.0,feature
+adults,Adults,numeric,persons,0.0,feature
+children,Children,numeric,persons,0.0,feature
+babies,Babies,numeric,persons,0.0,feature
+meal,Meal package,ordinal,SC/Undefined < BB < HB < FB,0.0,feature
+country,Country of origin,categorical,ISO 3166 code,0.41,feature
+market_segment,Market segment,categorical,8 levels,0.0,feature
+distribution_channel,Distribution channel,categorical,5 levels,0.0,feature
+is_repeated_guest,Guest stayed before,categorical (binary),0 / 1,0.0,feature
+previous_cancellations,Earlier bookings cancelled by the guest,numeric,bookings,0.0,feature
+previous_bookings_not_canceled,Earlier bookings not cancelled,numeric,bookings,0.0,feature
+reserved_room_type,Room type reserved (coded),categorical,10 levels,0.0,feature
+assigned_room_type,Room type assigned (coded),categorical,12 levels,0.0,excluded: known only at check-in (leakage)
+booking_changes,Changes made to the booking,numeric,changes,0.0,feature
+deposit_type,Deposit,categorical,No Deposit / Non Refund / Refundable,0.0,feature
+agent,Travel agency ID; missing = no agent,categorical,coded ID,13.69,feature
+company,Company ID; missing = no company,categorical,coded ID,94.31,excluded: 94.3% missing; replaced by has_company
+days_in_waiting_list,Days on the waiting list,numeric,days,0.0,feature
+customer_type,Type of booking,categorical,4 levels,0.0,feature
+adr,Average daily rate,numeric,EUR per night,0.0,feature
+required_car_parking_spaces,Parking spaces required,numeric,spaces,0.0,feature
+total_of_special_requests,Special requests,numeric,requests,0.0,feature
+reservation_status,Last status of the booking,categorical,Canceled / Check-Out / No-Show,0.0,excluded: leaks the target
+reservation_status_date,Date of the last status,date,date,0.0,excluded: leaks the target
